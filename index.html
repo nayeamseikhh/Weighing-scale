@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scale">
+      <div><h4>Weighing scale</h4></div>
+      <div>
+        <form class="col" name="form" onsubmit="return calculate()">
+          <div>
+            <p>পণ্যের ওজন Kg</p>
+            <input class="input" type="number" name="kg" />
+            <!-- <button>Submit</button> -->
+          </div>
+          <div>
+            <p>পণ্যের ওজন g</p>
+            <input class="input" type="number" name="gram" />
+            <!-- <button>Submit</button> -->
+          </div>
+
+          <div>
+            <p>কেজি দর</p>
+            <input class="input" type="number" name="inputMoney" />
+            <button type="submit">Submit</button>
+          </div>
+          <div>
+            <input class="input" id="display" disabled />
+            <p>আপনার মোট <span id="display2"></span> টাকা দিতে হবে</p>
+          </div>
+        </form>
+        <button
+          type="button"
+          style="width: 600px; margin-top: 20px"
+          id="clear"
+          onclick="clearAll()"
+        >
+          Clear
+        </button>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

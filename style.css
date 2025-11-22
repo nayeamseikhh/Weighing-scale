@@ -1,0 +1,46 @@
+body {
+  background-color: rgb(99, 133, 158);
+}
+.scale {
+  width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 16px;
+  background: #111;
+  color: rgb(83, 227, 0);
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+.col {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  column-gap: 25px;
+}
+
+.input {
+  font-size: 40px;
+  margin: 20px 0;
+  height: 40px;
+  width: 150px;
+  border-radius: 10px;
+  color: white;
+  background-color: rgba(23, 45, 0, 0.09);
+  transition: all linear 0.3s;
+}
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: 1px solid gray;
+  color: rgb(83, 227, 0);
+  border-radius: 10px;
+  cursor: pointer;
+  background: transparent;
+  font-weight: 700;
+}
+
+button:hover {
+  background-color: rgb(21, 36, 5);
+  transition: all linear 0.3s;
+}
